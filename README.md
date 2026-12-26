@@ -13,7 +13,7 @@ rely on third-party executables, which makes it also more difficult to run the p
 ## Play in your browser
 
 A sound-free JavaScript/HTML5 port of the board and AI logic lives in [`docs/`](docs) and is playable
-directly on GitHub Pages (enable it in **Settings → Pages → Deploy from branch → `main` / `docs`).
+directly on **[GitHub Pages](https://dokaspar.github.io/confaive/)**.
 
 ## How to run the original 1999 QBasic version
 
